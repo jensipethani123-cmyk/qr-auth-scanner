@@ -20,3 +20,10 @@ A Python-based desktop application built using Tkinter and OpenCV for secure use
 1. Clone the repository:
    ```bash
    git clone [https://github.com/jensipethani123-cmyk/sccner.git](https://github.com/jensipethani123-cmyk/sccner.git)
+
+   ## 🎥 Demo / Output
+
+![QR Scanner Demo](scnnner.gif)
+
+---
+**Author:** Jensi Pethani
